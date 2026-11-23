@@ -2,7 +2,7 @@
   "meta": {
     "progetto": "SOFIA - Prototipo di assistente virtuale per i Centri per l’Impiego",
     "versione": "clean",
-    "ultimo_aggiornamento": "2026-11-22",
+    "ultimo_aggiornamento": "2026-11-23",
     "avviso": "⚠️ Questo file JSON è generato a scopo di test. I dati non sono ufficiali e possono contenere errori o essere incompleti. Usare solo per prototipazione tecnica interna."
   },
   "offerte": [
@@ -20,7 +20,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-20",
       "DataScadenzaISO": "2026-12-03",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16666"
     },
     {
       "CPI": "CPI TIVOLI",
@@ -36,7 +36,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-20",
       "DataScadenzaISO": "2026-12-07",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16664"
     },
     {
       "CPI": "CPI ROMA TESTACCIO",
@@ -68,7 +68,7 @@
       "Preselezione Riservata": "Disabili art 1 Legge 68/99",
       "DataInserimentoISO": "2026-11-20",
       "DataScadenzaISO": "2026-12-09",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16665"
     },
     {
       "CPI": "SILD_LATINA",
@@ -100,7 +100,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-20",
       "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16663"
     },
     {
       "CPI": "CPI ALBANO",
@@ -116,7 +116,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-19",
       "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16662"
     },
     {
       "CPI": "CPI FONDI",
@@ -132,7 +132,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-19",
       "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16659"
     },
     {
       "CPI": "CPI CASSINO",
@@ -180,7 +180,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-19",
       "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16661"
     },
     {
       "CPI": "CPI PALESTRINA",
@@ -196,7 +196,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-19",
       "DataScadenzaISO": "2026-12-01",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16660"
     },
     {
       "CPI": "CPI FONDI",
