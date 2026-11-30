@@ -2,7 +2,7 @@
   "meta": {
     "progetto": "SOFIA - Prototipo di assistente virtuale per i Centri per l’Impiego",
     "versione": "clean",
-    "ultimo_aggiornamento": "2026-11-29",
+    "ultimo_aggiornamento": "2026-11-30",
     "avviso": "⚠️ Questo file JSON è generato a scopo di test. I dati non sono ufficiali e possono contenere errori o essere incompleti. Usare solo per prototipazione tecnica interna."
   },
   "offerte": [
@@ -20,7 +20,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-27",
       "DataScadenzaISO": "2026-12-18",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16737"
     },
     {
       "CPI": "CPI LATINA",
@@ -36,7 +36,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-27",
       "DataScadenzaISO": "2026-12-14",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16739"
     },
     {
       "CPI": "CPI MORLUPO",
@@ -52,7 +52,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-27",
       "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16738"
     },
     {
       "CPI": "SILD_FROSINONE",
@@ -68,7 +68,7 @@
       "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-26",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16735"
     },
     {
       "CPI": "SILD_LATINA",
@@ -84,7 +84,7 @@
       "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-14",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16736"
     },
     {
       "CPI": "CPI ROMA CINECITTA'",
@@ -100,7 +100,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-01",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16734"
     },
     {
       "CPI": "CPI CERVETERI",
@@ -116,7 +116,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-02",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16732"
     },
     {
       "CPI": "CPI PASSO CORESE",
@@ -132,7 +132,7 @@
       "Preselezione Riservata": "NO",
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16729"
     },
     {
       "CPI": "CPI FROSINONE",
@@ -148,7 +148,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16733"
     },
     {
       "CPI": "CPI GUIDONIA",
@@ -164,7 +164,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-07",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16731"
     },
     {
       "CPI": "SILD_FROSINONE",
@@ -196,7 +196,7 @@
       "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-17",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16730"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -212,7 +212,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16717"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -228,7 +228,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16728"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -244,7 +244,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16727"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -260,7 +260,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16726"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -276,7 +276,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16725"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -292,7 +292,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16724"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -308,7 +308,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16718"
     },
     {
       "CPI": "CPI POMEZIA",
@@ -324,7 +324,7 @@
       "Preselezione Riservata": "Disabili art 1 Legge 68/99",
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-09",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16716"
     },
     {
       "CPI": "CPI POMEZIA",
@@ -372,7 +372,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16719"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -388,7 +388,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16722"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -404,7 +404,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16721"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -420,7 +420,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16723"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -436,7 +436,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": null
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16720"
     },
     {
       "CPI": "CPI ANZIO",
@@ -1064,22 +1064,6 @@
     },
     {
       "CPI": "CPI ROMA TIBURTINO",
-      "ID_Richiesta": "P1079C10",
-      "DataInserimento": "18/11/2026",
-      "DataScadenza": "02/12/2026",
-      "Azienda": "IL MATTARELLO D'ORO S.R.L",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Addetti alla preparazione, alla cottura e alla vendita di cibi in fast food, tavole calde, rosticcerie ed esercizi assimilati",
-      "Mansioni": "ADDETTO AL BANCO, ALLA VENDITA DEI PRODOTTI, PIZZA E FRITTI",
-      "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "NON DEFINITO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-18",
-      "DataScadenzaISO": "2026-12-02",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16652"
-    },
-    {
-      "CPI": "CPI ROMA TIBURTINO",
       "ID_Richiesta": "P1081C10",
       "DataInserimento": "18/11/2026",
       "DataScadenza": "30/11/2026",
@@ -1095,84 +1079,20 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16654"
     },
     {
-      "CPI": "SILD_LATINA",
-      "ID_Richiesta": "P133SSL",
-      "DataInserimento": "17/11/2026",
-      "DataScadenza": "03/12/2026",
-      "Azienda": "KYDEA SRL",
+      "CPI": "CPI ROMA TIBURTINO",
+      "ID_Richiesta": "P1079C10",
+      "DataInserimento": "18/11/2026",
+      "DataScadenza": "02/12/2026",
+      "Azienda": "IL MATTARELLO D'ORO S.R.L",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "analista e progettista di software",
-      "Mansioni": "programmatori e analisti software con competenze sistemistiche e di supporto agli applicativi software",
-      "ComuneSedeLavoro": "Latina",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
-      "DataInserimentoISO": "2026-11-17",
-      "DataScadenzaISO": "2026-12-03",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16020"
-    },
-    {
-      "CPI": "CPI ROMA TORRE_ANGELA",
-      "ID_Richiesta": "P855C11",
-      "DataInserimento": "17/11/2026",
-      "DataScadenza": "15/12/2026",
-      "Azienda": "FISCO & LAVORO SRLS",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Addetti alla contabilità",
-      "Mansioni": "attività di contabilità ordinaria ed analitica, incluse registrazioni prima nota, gestione fatture attive e passive e supporto alla predisposizione di bilanci cee e dichiarativi",
+      "Qualifica": "Addetti alla preparazione, alla cottura e alla vendita di cibi in fast food, tavole calde, rosticcerie ed esercizi assimilati",
+      "Mansioni": "ADDETTO AL BANCO, ALLA VENDITA DEI PRODOTTI, PIZZA E FRITTI",
       "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "TipoContratto": "NON DEFINITO",
       "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-17",
-      "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16650"
-    },
-    {
-      "CPI": "CPI LATINA",
-      "ID_Richiesta": "P456S09",
-      "DataInserimento": "17/11/2026",
-      "DataScadenza": "30/11/2026",
-      "Azienda": "WINTEL SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "tecnico specialista di applicazioni informatiche",
-      "Mansioni": "TECNICO E ASSISTENZA INFORMATICA",
-      "ComuneSedeLavoro": "Latina",
-      "TipoContratto": "TIROCINIO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-17",
-      "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16649"
-    },
-    {
-      "CPI": "CPI ROMA CASAL BERTONE",
-      "ID_Richiesta": "P287C05",
-      "DataInserimento": "17/11/2026",
-      "DataScadenza": "30/11/2026",
-      "Azienda": "ECOCLEANING ITALIA SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "infermiere",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-17",
-      "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16670"
-    },
-    {
-      "CPI": "CPI CIVITAVECCHIA",
-      "ID_Richiesta": "P144N04",
-      "DataInserimento": "17/11/2026",
-      "DataScadenza": "30/11/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "addetto ad attività di back office - BACK OPERATIONS OFFICER",
-      "Mansioni": "La persona supporterà il team nelle attività amministrative e operative dell'ufficio, occupandosi della gestione della documentazione, della verifica della fatturazione rispetto agli accordi contrattuali,\ndell'aggiornamento de gestionale operativo e dei rapporti con clienti, fornitori e team interni.",
-      "ComuneSedeLavoro": "Civitavecchia",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
-      "DataInserimentoISO": "2026-11-17",
-      "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16632"
+      "DataInserimentoISO": "2026-11-18",
+      "DataScadenzaISO": "2026-12-02",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16652"
     },
     {
       "CPI": "CPI FRASCATI",
@@ -1192,35 +1112,35 @@
     },
     {
       "CPI": "SILD_LATINA",
-      "ID_Richiesta": "P141SSL",
+      "ID_Richiesta": "P133SSL",
       "DataInserimento": "17/11/2026",
       "DataScadenza": "03/12/2026",
-      "Azienda": "S4BT Srl",
+      "Azienda": "KYDEA SRL",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Technical Operations Technician",
-      "Mansioni": "Gestione dei processi di quality assurance e farmacovigilanza, definizione e garanzia degli standard di qualità del sito produttivo farmaceutico in conformità con le linee guida nazionali e internazionali, redazione e supervisione della documentazione di qualità.\nAttività: - Esecuzione di attività operative in campo in ambito process, cleaning e packaging - Preparazione materiale necessario per la corretta operatività in campo- Sistemi operativi Windows/Linux, Firewall (es. - Compilazione e verifica di tutto il materiale documentale previsto per la documentazione delle attività in campo\n- Esecuzione campionamenti e gestione/consegna dei campioni",
+      "Qualifica": "analista e progettista di software",
+      "Mansioni": "programmatori e analisti software con competenze sistemistiche e di supporto agli applicativi software",
       "ComuneSedeLavoro": "Latina",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
-      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
       "DataInserimentoISO": "2026-11-17",
       "DataScadenzaISO": "2026-12-03",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16474"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16020"
     },
     {
       "CPI": "SILD_LATINA",
-      "ID_Richiesta": "P140SSL",
+      "ID_Richiesta": "P138SSL",
       "DataInserimento": "17/11/2026",
       "DataScadenza": "03/12/2026",
       "Azienda": "S4BT Srl",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Amministratori di sistemi",
-      "Mansioni": "Installazione, configurazione, manutenzione ordinaria e straordinaria dei server, dei sistemi operativi e dell'infrastruttura di rete hardware e software\nAttività: - Amministrazione e gestione di infrastrutture IT ibride (on-premise e cloud) - Configurazione, monitoraggio e manutenzione di: Virtual Machine (VMware, Hyper-V, ecc.) - Sistemi operativi Windows/Linux, Firewall (es. Fortinet, pfSense), e sistemi di backup e disaster recovery - Attività base in SQL (query, join, troubleshooting) - Integrazione di sistemi terzi (ERP, Active Directory, strumenti di monitoraggio, ecc.)",
+      "Qualifica": "Consultant",
+      "Mansioni": "Pianificazione dei test, stesura ed esecuzione dei protocolli IQ/OQ/PQ, attività documentale.",
       "ComuneSedeLavoro": "Latina",
       "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
       "Preselezione Riservata": "Disabili art 1 Legge 68/99",
       "DataInserimentoISO": "2026-11-17",
       "DataScadenzaISO": "2026-12-03",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16473"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16469"
     },
     {
       "CPI": "SILD_LATINA",
@@ -1240,99 +1160,99 @@
     },
     {
       "CPI": "SILD_LATINA",
-      "ID_Richiesta": "P138SSL",
+      "ID_Richiesta": "P140SSL",
       "DataInserimento": "17/11/2026",
       "DataScadenza": "03/12/2026",
       "Azienda": "S4BT Srl",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Consultant",
-      "Mansioni": "Pianificazione dei test, stesura ed esecuzione dei protocolli IQ/OQ/PQ, attività documentale.",
+      "Qualifica": "Amministratori di sistemi",
+      "Mansioni": "Installazione, configurazione, manutenzione ordinaria e straordinaria dei server, dei sistemi operativi e dell'infrastruttura di rete hardware e software\nAttività: - Amministrazione e gestione di infrastrutture IT ibride (on-premise e cloud) - Configurazione, monitoraggio e manutenzione di: Virtual Machine (VMware, Hyper-V, ecc.) - Sistemi operativi Windows/Linux, Firewall (es. Fortinet, pfSense), e sistemi di backup e disaster recovery - Attività base in SQL (query, join, troubleshooting) - Integrazione di sistemi terzi (ERP, Active Directory, strumenti di monitoraggio, ecc.)",
       "ComuneSedeLavoro": "Latina",
       "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
       "Preselezione Riservata": "Disabili art 1 Legge 68/99",
       "DataInserimentoISO": "2026-11-17",
       "DataScadenzaISO": "2026-12-03",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16469"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16473"
     },
     {
-      "CPI": "CPI VELLETRI",
-      "ID_Richiesta": "P227C14",
-      "DataInserimento": "16/11/2026",
-      "DataScadenza": "29/11/2026",
+      "CPI": "SILD_LATINA",
+      "ID_Richiesta": "P141SSL",
+      "DataInserimento": "17/11/2026",
+      "DataScadenza": "03/12/2026",
+      "Azienda": "S4BT Srl",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Technical Operations Technician",
+      "Mansioni": "Gestione dei processi di quality assurance e farmacovigilanza, definizione e garanzia degli standard di qualità del sito produttivo farmaceutico in conformità con le linee guida nazionali e internazionali, redazione e supervisione della documentazione di qualità.\nAttività: - Esecuzione di attività operative in campo in ambito process, cleaning e packaging - Preparazione materiale necessario per la corretta operatività in campo- Sistemi operativi Windows/Linux, Firewall (es. - Compilazione e verifica di tutto il materiale documentale previsto per la documentazione delle attività in campo\n- Esecuzione campionamenti e gestione/consegna dei campioni",
+      "ComuneSedeLavoro": "Latina",
+      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
+      "DataInserimentoISO": "2026-11-17",
+      "DataScadenzaISO": "2026-12-03",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16474"
+    },
+    {
+      "CPI": "CPI ROMA TORRE_ANGELA",
+      "ID_Richiesta": "P855C11",
+      "DataInserimento": "17/11/2026",
+      "DataScadenza": "15/12/2026",
+      "Azienda": "FISCO & LAVORO SRLS",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Addetti alla contabilità",
+      "Mansioni": "attività di contabilità ordinaria ed analitica, incluse registrazioni prima nota, gestione fatture attive e passive e supporto alla predisposizione di bilanci cee e dichiarativi",
+      "ComuneSedeLavoro": "Roma",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-17",
+      "DataScadenzaISO": "2026-12-15",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16650"
+    },
+    {
+      "CPI": "CPI CIVITAVECCHIA",
+      "ID_Richiesta": "P144N04",
+      "DataInserimento": "17/11/2026",
+      "DataScadenza": "30/11/2026",
       "Azienda": "Azienda riservata",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Manovali e personale non qualificato dell’edilizia civile e professioni assimilate",
-      "Mansioni": "operaio non qualificato di cantiere mobile temporaneo, addetto a lavori generici e di fatica con patente c+cqc+carta tachigrafa",
-      "ComuneSedeLavoro": "Velletri",
+      "Qualifica": "addetto ad attività di back office - BACK OPERATIONS OFFICER",
+      "Mansioni": "La persona supporterà il team nelle attività amministrative e operative dell'ufficio, occupandosi della gestione della documentazione, della verifica della fatturazione rispetto agli accordi contrattuali,\ndell'aggiornamento de gestionale operativo e dei rapporti con clienti, fornitori e team interni.",
+      "ComuneSedeLavoro": "Civitavecchia",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
-      "DataInserimentoISO": "2026-11-16",
-      "DataScadenzaISO": "2026-11-29",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14269"
+      "DataInserimentoISO": "2026-11-17",
+      "DataScadenzaISO": "2026-11-30",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16632"
     },
     {
-      "CPI": "CPI SORA",
-      "ID_Richiesta": "P230S13",
-      "DataInserimento": "16/11/2026",
+      "CPI": "CPI ROMA CASAL BERTONE",
+      "ID_Richiesta": "P287C05",
+      "DataInserimento": "17/11/2026",
       "DataScadenza": "30/11/2026",
-      "Azienda": "SALUS SRL",
-      "NumeroLavoratoriRichiesti": 2,
+      "Azienda": "ECOCLEANING ITALIA SRL",
+      "NumeroLavoratoriRichiesti": 1,
       "Qualifica": "infermiere",
-      "Mansioni": "SOMMINISTRAZIONE TERAPIA, CURA E IGIENE DEL MALATO",
-      "ComuneSedeLavoro": "Isola del Liri",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Roma",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-16",
+      "DataInserimentoISO": "2026-11-17",
       "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16638"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16670"
     },
     {
-      "CPI": "CPI ANAGNI",
-      "ID_Richiesta": "P171S01",
-      "DataInserimento": "16/11/2026",
+      "CPI": "CPI LATINA",
+      "ID_Richiesta": "P456S09",
+      "DataInserimento": "17/11/2026",
       "DataScadenza": "30/11/2026",
-      "Azienda": "ERRE EMME SRL",
+      "Azienda": "WINTEL SRL",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Conduttori di macchinari industriali per la lavorazione dei cereali",
-      "Mansioni": "La risorsa si occuperà di attività di magazzino, produzione, insacco e movimentazione con carrello elevatore. In fase iniziale è previsto affiancamento al capo produzione, con prospettiva di conduzione autonoma dell'impianto di produzione dei mangimi.",
-      "ComuneSedeLavoro": "Paliano",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Qualifica": "tecnico specialista di applicazioni informatiche",
+      "Mansioni": "TECNICO E ASSISTENZA INFORMATICA",
+      "ComuneSedeLavoro": "Latina",
+      "TipoContratto": "TIROCINIO",
       "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-16",
+      "DataInserimentoISO": "2026-11-17",
       "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16646"
-    },
-    {
-      "CPI": "CPI MARINO",
-      "ID_Richiesta": "P232C04",
-      "DataInserimento": "16/11/2026",
-      "DataScadenza": "01/12/2026",
-      "Azienda": "Centro FKT Cilento Srl",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Professioni qualificate nei servizi sanitari e sociali  - Operatore addetto al trasporto e all'accompagnamento",
-      "Mansioni": "ADDETTO AL TRASPORTO CON SUPPORTO ALLA SALITA E DISCESA DI PERSONE DISABILI ADULTI -RAPPORTO CON LE FAMIGLIE -  CON DISPONIBILITA' A PARTECIPARE  A RIUNIONI AZIENDALI",
-      "ComuneSedeLavoro": "Marino",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-16",
-      "DataScadenzaISO": "2026-12-01",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16642"
-    },
-    {
-      "CPI": "CPI MARINO",
-      "ID_Richiesta": "P233C04",
-      "DataInserimento": "16/11/2026",
-      "DataScadenza": "01/12/2026",
-      "Azienda": "Centro FKT Cilento Srl",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Professioni qualificate nei servizi sanitari e sociali  - OSS- OPERATORE SOCIO SANITARIO",
-      "Mansioni": "ASSISTENZA DIRETTA ALLA PERSONA E CURA -AIUTO SUGLI SPOSTAMENTI-SUPPORTO ATTIVITA' EDUCATIVA E   LABORATORI, COLLABORARE CON GLI EDUCATURI PER USCITE SUL TERRITORIO- ACCOGLIENZA , CAPACITA'  DI ASCOLTO, DIPONIBILITA' PARTECIPAZIONI RIUNIONE  AZIENDALI ",
-      "ComuneSedeLavoro": "MARINO",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-16",
-      "DataScadenzaISO": "2026-12-01",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16643"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16649"
     },
     {
       "CPI": "SILD_FROSINONE",
@@ -1367,36 +1287,84 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16644"
     },
     {
-      "CPI": "CPI PALESTRINA",
-      "ID_Richiesta": "P295S10",
+      "CPI": "CPI VELLETRI",
+      "ID_Richiesta": "P227C14",
       "DataInserimento": "16/11/2026",
-      "DataScadenza": "28/11/2026",
-      "Azienda": "LONGHI CONSULTING SRLS",
-      "NumeroLavoratoriRichiesti": 2,
+      "DataScadenza": "29/11/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
       "Qualifica": "Manovali e personale non qualificato dell’edilizia civile e professioni assimilate",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Palestrina",
+      "Mansioni": "operaio non qualificato di cantiere mobile temporaneo, addetto a lavori generici e di fatica con patente c+cqc+carta tachigrafa",
+      "ComuneSedeLavoro": "Velletri",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
+      "DataInserimentoISO": "2026-11-16",
+      "DataScadenzaISO": "2026-11-29",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14269"
+    },
+    {
+      "CPI": "CPI MARINO",
+      "ID_Richiesta": "P232C04",
+      "DataInserimento": "16/11/2026",
+      "DataScadenza": "01/12/2026",
+      "Azienda": "Centro FKT Cilento Srl",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Professioni qualificate nei servizi sanitari e sociali  - Operatore addetto al trasporto e all'accompagnamento",
+      "Mansioni": "ADDETTO AL TRASPORTO CON SUPPORTO ALLA SALITA E DISCESA DI PERSONE DISABILI ADULTI -RAPPORTO CON LE FAMIGLIE -  CON DISPONIBILITA' A PARTECIPARE  A RIUNIONI AZIENDALI",
+      "ComuneSedeLavoro": "Marino",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-16",
-      "DataScadenzaISO": "2026-11-28",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16639"
+      "DataScadenzaISO": "2026-12-01",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16642"
     },
     {
-      "CPI": "SILD_RIETI",
-      "ID_Richiesta": "P60NSR",
-      "DataInserimento": "13/11/2026",
-      "DataScadenza": "10/12/2026",
-      "Azienda": "Azienda riservata",
+      "CPI": "CPI ANAGNI",
+      "ID_Richiesta": "P171S01",
+      "DataInserimento": "16/11/2026",
+      "DataScadenza": "30/11/2026",
+      "Azienda": "ERRE EMME SRL",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Personale non qualificato delle attività industriali e professioni assimilate",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Rieti",
+      "Qualifica": "Conduttori di macchinari industriali per la lavorazione dei cereali",
+      "Mansioni": "La risorsa si occuperà di attività di magazzino, produzione, insacco e movimentazione con carrello elevatore. In fase iniziale è previsto affiancamento al capo produzione, con prospettiva di conduzione autonoma dell'impianto di produzione dei mangimi.",
+      "ComuneSedeLavoro": "Paliano",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
-      "DataInserimentoISO": "2026-11-13",
-      "DataScadenzaISO": "2026-12-10",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16614"
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-16",
+      "DataScadenzaISO": "2026-11-30",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16646"
+    },
+    {
+      "CPI": "CPI SORA",
+      "ID_Richiesta": "P230S13",
+      "DataInserimento": "16/11/2026",
+      "DataScadenza": "30/11/2026",
+      "Azienda": "SALUS SRL",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "infermiere",
+      "Mansioni": "SOMMINISTRAZIONE TERAPIA, CURA E IGIENE DEL MALATO",
+      "ComuneSedeLavoro": "Isola del Liri",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-16",
+      "DataScadenzaISO": "2026-11-30",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16638"
+    },
+    {
+      "CPI": "CPI MARINO",
+      "ID_Richiesta": "P233C04",
+      "DataInserimento": "16/11/2026",
+      "DataScadenza": "01/12/2026",
+      "Azienda": "Centro FKT Cilento Srl",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Professioni qualificate nei servizi sanitari e sociali  - OSS- OPERATORE SOCIO SANITARIO",
+      "Mansioni": "ASSISTENZA DIRETTA ALLA PERSONA E CURA -AIUTO SUGLI SPOSTAMENTI-SUPPORTO ATTIVITA' EDUCATIVA E   LABORATORI, COLLABORARE CON GLI EDUCATURI PER USCITE SUL TERRITORIO- ACCOGLIENZA , CAPACITA'  DI ASCOLTO, DIPONIBILITA' PARTECIPAZIONI RIUNIONE  AZIENDALI ",
+      "ComuneSedeLavoro": "MARINO",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-16",
+      "DataScadenzaISO": "2026-12-01",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16643"
     },
     {
       "CPI": "CPI COLLEFERRO",
@@ -1413,6 +1381,22 @@
       "DataInserimentoISO": "2026-11-13",
       "DataScadenzaISO": "2026-12-07",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16617"
+    },
+    {
+      "CPI": "SILD_RIETI",
+      "ID_Richiesta": "P60NSR",
+      "DataInserimento": "13/11/2026",
+      "DataScadenza": "10/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Personale non qualificato delle attività industriali e professioni assimilate",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Rieti",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
+      "DataInserimentoISO": "2026-11-13",
+      "DataScadenzaISO": "2026-12-10",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16614"
     },
     {
       "CPI": "SILD_ROMA",
