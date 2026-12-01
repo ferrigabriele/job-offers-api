@@ -2,25 +2,25 @@
   "meta": {
     "progetto": "SOFIA - Prototipo di assistente virtuale per i Centri per l’Impiego",
     "versione": "clean",
-    "ultimo_aggiornamento": "2026-11-30",
+    "ultimo_aggiornamento": "2026-12-01",
     "avviso": "⚠️ Questo file JSON è generato a scopo di test. I dati non sono ufficiali e possono contenere errori o essere incompleti. Usare solo per prototipazione tecnica interna."
   },
   "offerte": [
     {
-      "CPI": "CPI COLLEFERRO",
-      "ID_Richiesta": "P257S05",
-      "DataInserimento": "27/11/2026",
-      "DataScadenza": "18/12/2026",
-      "Azienda": "Azienda riservata",
+      "CPI": "CPI ROMA CINECITTA'",
+      "ID_Richiesta": "P1220C06",
+      "DataInserimento": "30/11/2026",
+      "DataScadenza": "15/12/2026",
+      "Azienda": "CREA-Consiglio per la ricerca in agricoltura e l'analisi dell'economia agraria",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Carpentieri e montatori di carpenteria metallica",
-      "Mansioni": "INSTALLAZIONE DELLE COPERTURE METALLICHE E RIVESTIMENTI DI FACCIATE IN METALLO INCLUSO LE SOTTOSTRUTTURE E LATTONERIE",
-      "ComuneSedeLavoro": "Colleferro",
-      "TipoContratto": "APPRENDISTATO PROFESSIONALIZZANTE O CONTRATTO DI MESTIERE",
+      "Qualifica": "Agricoltori e operai agricoli specializzati di colture in pieno campo",
+      "Mansioni": "Utilizzo di trattori agricoli, aratri, fresatrici e decespugliatori; operazioni di potatura verde, diradamento, innesti,allevamento e cure colturali in pieno campo o serra",
+      "ComuneSedeLavoro": "Roma  ",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-27",
-      "DataScadenzaISO": "2026-12-18",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16737"
+      "DataInserimentoISO": "2026-11-30",
+      "DataScadenzaISO": "2026-12-15",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16647"
     },
     {
       "CPI": "CPI LATINA",
@@ -55,20 +55,52 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16738"
     },
     {
-      "CPI": "SILD_FROSINONE",
-      "ID_Richiesta": "P184SSF",
-      "DataInserimento": "26/11/2026",
-      "DataScadenza": "26/12/2026",
-      "Azienda": "SPEMITAL - S.P.A.",
+      "CPI": "CPI COLLEFERRO",
+      "ID_Richiesta": "P257S05",
+      "DataInserimento": "27/11/2026",
+      "DataScadenza": "18/12/2026",
+      "Azienda": "Azienda riservata",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "ordinatore di magazzino",
-      "Mansioni": "aLLESTITORE DI COMMISSIONI EI MAGAZZINI D'INGROSSO MEDICINALI CON L'AUSILIO DI SUPPORTI INFORMATICI.",
-      "ComuneSedeLavoro": "Frosinone",
+      "Qualifica": "Carpentieri e montatori di carpenteria metallica",
+      "Mansioni": "INSTALLAZIONE DELLE COPERTURE METALLICHE E RIVESTIMENTI DI FACCIATE IN METALLO INCLUSO LE SOTTOSTRUTTURE E LATTONERIE",
+      "ComuneSedeLavoro": "Colleferro",
+      "TipoContratto": "APPRENDISTATO PROFESSIONALIZZANTE O CONTRATTO DI MESTIERE",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-27",
+      "DataScadenzaISO": "2026-12-18",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16737"
+    },
+    {
+      "CPI": "CPI FROSINONE",
+      "ID_Richiesta": "P972S08",
+      "DataInserimento": "26/11/2026",
+      "DataScadenza": "11/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "Lettori di contatori, collettori di monete e professioni assimilate - FOTOLETTURA DI CONTATORI D'UTENZA",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "MOROLO",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-26",
+      "DataScadenzaISO": "2026-12-11",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16733"
+    },
+    {
+      "CPI": "CPI GUIDONIA",
+      "ID_Richiesta": "P263C03",
+      "DataInserimento": "26/11/2026",
+      "DataScadenza": "17/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Autisti di taxi, conduttori di automobili, furgoni e altri veicoli per trasporto di persone",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Guidonia Montecelio",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
       "DataInserimentoISO": "2026-11-26",
-      "DataScadenzaISO": "2026-12-26",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16735"
+      "DataScadenzaISO": "2026-12-17",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16730"
     },
     {
       "CPI": "SILD_LATINA",
@@ -85,6 +117,22 @@
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-14",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16736"
+    },
+    {
+      "CPI": "CPI PASSO CORESE",
+      "ID_Richiesta": "P122N15",
+      "DataInserimento": "26/11/2026",
+      "DataScadenza": "15/12/2026",
+      "Azienda": "LORA ROBERTO PAOLO",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Addetti all'assistenza personale",
+      "Mansioni": "PULIZIA CASA, PERSONA, SOMMINISTRAZIONE MEDICINE.",
+      "ComuneSedeLavoro": "Fara in Sabina",
+      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Preselezione Riservata": "NO",
+      "DataInserimentoISO": "2026-11-26",
+      "DataScadenzaISO": "2026-12-15",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16729"
     },
     {
       "CPI": "CPI ROMA CINECITTA'",
@@ -119,38 +167,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16732"
     },
     {
-      "CPI": "CPI PASSO CORESE",
-      "ID_Richiesta": "P122N15",
-      "DataInserimento": "26/11/2026",
-      "DataScadenza": "15/12/2026",
-      "Azienda": "LORA ROBERTO PAOLO",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Addetti all'assistenza personale",
-      "Mansioni": "PULIZIA CASA, PERSONA, SOMMINISTRAZIONE MEDICINE.",
-      "ComuneSedeLavoro": "Fara in Sabina",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
-      "Preselezione Riservata": "NO",
-      "DataInserimentoISO": "2026-11-26",
-      "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16729"
-    },
-    {
-      "CPI": "CPI FROSINONE",
-      "ID_Richiesta": "P972S08",
-      "DataInserimento": "26/11/2026",
-      "DataScadenza": "11/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "Lettori di contatori, collettori di monete e professioni assimilate - FOTOLETTURA DI CONTATORI D'UTENZA",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "MOROLO",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-26",
-      "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16733"
-    },
-    {
       "CPI": "CPI GUIDONIA",
       "ID_Richiesta": "P264C03",
       "DataInserimento": "26/11/2026",
@@ -165,6 +181,22 @@
       "DataInserimentoISO": "2026-11-26",
       "DataScadenzaISO": "2026-12-07",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16731"
+    },
+    {
+      "CPI": "SILD_FROSINONE",
+      "ID_Richiesta": "P184SSF",
+      "DataInserimento": "26/11/2026",
+      "DataScadenza": "26/12/2026",
+      "Azienda": "SPEMITAL - S.P.A.",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "ordinatore di magazzino",
+      "Mansioni": "aLLESTITORE DI COMMISSIONI EI MAGAZZINI D'INGROSSO MEDICINALI CON L'AUSILIO DI SUPPORTI INFORMATICI.",
+      "ComuneSedeLavoro": "Frosinone",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
+      "DataInserimentoISO": "2026-11-26",
+      "DataScadenzaISO": "2026-12-26",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16735"
     },
     {
       "CPI": "SILD_FROSINONE",
@@ -183,20 +215,20 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16322"
     },
     {
-      "CPI": "CPI GUIDONIA",
-      "ID_Richiesta": "P263C03",
-      "DataInserimento": "26/11/2026",
-      "DataScadenza": "17/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Autisti di taxi, conduttori di automobili, furgoni e altri veicoli per trasporto di persone",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Guidonia Montecelio",
+      "CPI": "CPI ROMA OSTIA",
+      "ID_Richiesta": "P1445C07",
+      "DataInserimento": "25/11/2026",
+      "DataScadenza": "11/12/2026",
+      "Azienda": "Gruppo Arca S.p.A",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "piastrellista",
+      "Mansioni": "posa in opera di pavimenti e rivestimenti.",
+      "ComuneSedeLavoro": "Fiumicino",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Categorie protette art 18 Legge 68/99",
-      "DataInserimentoISO": "2026-11-26",
-      "DataScadenzaISO": "2026-12-17",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16730"
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-25",
+      "DataScadenzaISO": "2026-12-11",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16722"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -216,22 +248,6 @@
     },
     {
       "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1451C07",
-      "DataInserimento": "25/11/2026",
-      "DataScadenza": "11/12/2026",
-      "Azienda": "Gruppo Arca S.p.A",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "Installatori e montatori di macchinari e impianti industriali - Impiantista meccanico",
-      "Mansioni": "realizzazione, installazione, trasformazione e manutenzione di impianti meccanici e tecnologici presso edifici civili\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
-      "ComuneSedeLavoro": "Fiumicino",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-25",
-      "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16728"
-    },
-    {
-      "CPI": "CPI ROMA OSTIA",
       "ID_Richiesta": "P1450C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
@@ -248,7 +264,7 @@
     },
     {
       "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1449C07",
+      "ID_Richiesta": "P1446C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
       "Azienda": "Gruppo Arca S.p.A",
@@ -260,23 +276,23 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16726"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16723"
     },
     {
       "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1448C07",
+      "ID_Richiesta": "P1451C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
       "Azienda": "Gruppo Arca S.p.A",
       "NumeroLavoratoriRichiesti": 2,
       "Qualifica": "Installatori e montatori di macchinari e impianti industriali - Impiantista meccanico",
-      "Mansioni": "Realizzazione, installazione, trasformazione e manutenzione di impianti meccanici e tecnologici presso edifici civili\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "Mansioni": "realizzazione, installazione, trasformazione e manutenzione di impianti meccanici e tecnologici presso edifici civili\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
       "ComuneSedeLavoro": "Fiumicino",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16725"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16728"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -295,22 +311,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16724"
     },
     {
-      "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1441C07",
-      "DataInserimento": "25/11/2026",
-      "DataScadenza": "11/12/2026",
-      "Azienda": "Gruppo Arca S.p.A",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "muratore in mattoni lavori di manutenzione",
-      "Mansioni": "Esecuzione di opere murarie per costruzioni, ristrutturazioni e manutenzioni di edifici",
-      "ComuneSedeLavoro": "Fiumicino",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-25",
-      "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16718"
-    },
-    {
       "CPI": "CPI POMEZIA",
       "ID_Richiesta": "P459S11",
       "DataInserimento": "25/11/2026",
@@ -325,6 +325,22 @@
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-09",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16716"
+    },
+    {
+      "CPI": "CPI ROMA OSTIA",
+      "ID_Richiesta": "P1444C07",
+      "DataInserimento": "25/11/2026",
+      "DataScadenza": "11/12/2026",
+      "Azienda": "Gruppo Arca S.p.A",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "muratore in mattoni lavori di manutenzione",
+      "Mansioni": "esecuzione di opere murarie per costruzioni, ristrutturazioni e manutenzioni di edifici",
+      "ComuneSedeLavoro": "Fiumicino",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-25",
+      "DataScadenzaISO": "2026-12-11",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16721"
     },
     {
       "CPI": "CPI POMEZIA",
@@ -360,6 +376,22 @@
     },
     {
       "CPI": "CPI ROMA OSTIA",
+      "ID_Richiesta": "P1448C07",
+      "DataInserimento": "25/11/2026",
+      "DataScadenza": "11/12/2026",
+      "Azienda": "Gruppo Arca S.p.A",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "Installatori e montatori di macchinari e impianti industriali - Impiantista meccanico",
+      "Mansioni": "Realizzazione, installazione, trasformazione e manutenzione di impianti meccanici e tecnologici presso edifici civili\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "ComuneSedeLavoro": "Fiumicino",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-25",
+      "DataScadenzaISO": "2026-12-11",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16725"
+    },
+    {
+      "CPI": "CPI ROMA OSTIA",
       "ID_Richiesta": "P1442C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
@@ -376,39 +408,23 @@
     },
     {
       "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1445C07",
-      "DataInserimento": "25/11/2026",
-      "DataScadenza": "11/12/2026",
-      "Azienda": "Gruppo Arca S.p.A",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "piastrellista",
-      "Mansioni": "posa in opera di pavimenti e rivestimenti.",
-      "ComuneSedeLavoro": "Fiumicino",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-25",
-      "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16722"
-    },
-    {
-      "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1444C07",
+      "ID_Richiesta": "P1441C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
       "Azienda": "Gruppo Arca S.p.A",
       "NumeroLavoratoriRichiesti": 2,
       "Qualifica": "muratore in mattoni lavori di manutenzione",
-      "Mansioni": "esecuzione di opere murarie per costruzioni, ristrutturazioni e manutenzioni di edifici",
+      "Mansioni": "Esecuzione di opere murarie per costruzioni, ristrutturazioni e manutenzioni di edifici",
       "ComuneSedeLavoro": "Fiumicino",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16721"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16718"
     },
     {
       "CPI": "CPI ROMA OSTIA",
-      "ID_Richiesta": "P1446C07",
+      "ID_Richiesta": "P1449C07",
       "DataInserimento": "25/11/2026",
       "DataScadenza": "11/12/2026",
       "Azienda": "Gruppo Arca S.p.A",
@@ -420,7 +436,7 @@
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-11-25",
       "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16723"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16726"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -487,22 +503,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16711"
     },
     {
-      "CPI": "CPI CIVITAVECCHIA",
-      "ID_Richiesta": "P145N04",
-      "DataInserimento": "24/11/2026",
-      "DataScadenza": "30/11/2026",
-      "Azienda": "AUDIA SNC",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "perito elettronico",
-      "Mansioni": "montaggio di schede elettroniche e controllo qualita'",
-      "ComuneSedeLavoro": "Civitavecchia",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-24",
-      "DataScadenzaISO": "2026-11-30",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16661"
-    },
-    {
       "CPI": "CPI ANZIO",
       "ID_Richiesta": "P532S02",
       "DataInserimento": "24/11/2026",
@@ -517,6 +517,22 @@
       "DataInserimentoISO": "2026-11-24",
       "DataScadenzaISO": "2026-12-18",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16686"
+    },
+    {
+      "CPI": "CPI TARQUINIA",
+      "ID_Richiesta": "P229N09",
+      "DataInserimento": "24/11/2026",
+      "DataScadenza": "16/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "receptionist",
+      "Mansioni": "Gestione prenotazioni e cassa, check in e check out, assistenza al cliente, gestione e-mail e telefonate.",
+      "ComuneSedeLavoro": "Montalto di Castro",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-24",
+      "DataScadenzaISO": "2026-12-16",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16681"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -615,6 +631,38 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16706"
     },
     {
+      "CPI": "CPI CIVITAVECCHIA",
+      "ID_Richiesta": "P145N04",
+      "DataInserimento": "24/11/2026",
+      "DataScadenza": "30/11/2026",
+      "Azienda": "AUDIA SNC",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "perito elettronico",
+      "Mansioni": "montaggio di schede elettroniche e controllo qualita'",
+      "ComuneSedeLavoro": "Civitavecchia",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-24",
+      "DataScadenzaISO": "2026-11-30",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16661"
+    },
+    {
+      "CPI": "CPI CIVITA CASTELLANA",
+      "ID_Richiesta": "P317N03",
+      "DataInserimento": "24/11/2026",
+      "DataScadenza": "20/12/2026",
+      "Azienda": "CENTRO IMPIANTI TOP SERVICE SRLS",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "termoidraulico",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Civita Castellana",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-24",
+      "DataScadenzaISO": "2026-12-20",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16708"
+    },
+    {
       "CPI": "CPI PALESTRINA",
       "ID_Richiesta": "P285S10",
       "DataInserimento": "24/11/2026",
@@ -663,38 +711,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16678"
     },
     {
-      "CPI": "CPI CIVITA CASTELLANA",
-      "ID_Richiesta": "P317N03",
-      "DataInserimento": "24/11/2026",
-      "DataScadenza": "20/12/2026",
-      "Azienda": "CENTRO IMPIANTI TOP SERVICE SRLS",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "termoidraulico",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Civita Castellana",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-24",
-      "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16708"
-    },
-    {
-      "CPI": "CPI TARQUINIA",
-      "ID_Richiesta": "P229N09",
-      "DataInserimento": "24/11/2026",
-      "DataScadenza": "16/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "receptionist",
-      "Mansioni": "Gestione prenotazioni e cassa, check in e check out, assistenza al cliente, gestione e-mail e telefonate.",
-      "ComuneSedeLavoro": "Montalto di Castro",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-24",
-      "DataScadenzaISO": "2026-12-16",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16681"
-    },
-    {
       "CPI": "CPI ROMA TESTACCIO",
       "ID_Richiesta": "P891C09",
       "DataInserimento": "23/11/2026",
@@ -725,22 +741,6 @@
       "DataInserimentoISO": "2026-11-23",
       "DataScadenzaISO": "2026-12-06",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16675"
-    },
-    {
-      "CPI": "SILD_ROMA",
-      "ID_Richiesta": "P608CSI",
-      "DataInserimento": "23/11/2026",
-      "DataScadenza": "11/12/2026",
-      "Azienda": "INCRESO SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Specialisti della gestione e del controllo nelle imprese private",
-      "Mansioni": "JUNIOR COMPLIANCE SPECIALIST - SUPPORTO OPERATIVO E DATA ENTRY NELLA RACCOLTA DOCUMENTALE FINALIZZATA ALLE CERTIFICAZIONI AZIENDALI E MONITORAGGIO DEI PROCESSI INTERNI, SOTTO LA DIRETTA GUIDA E SUPERVISIONEDEI RESPONSABILI.",
-      "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
-      "DataInserimentoISO": "2026-11-23",
-      "DataScadenzaISO": "2026-12-11",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16435"
     },
     {
       "CPI": "CPI ROMA CINECITTA'",
@@ -791,20 +791,20 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16645"
     },
     {
-      "CPI": "CPI TIVOLI",
-      "ID_Richiesta": "P229C13",
-      "DataInserimento": "20/11/2026",
-      "DataScadenza": "07/12/2026",
-      "Azienda": "MG MONTAGGI",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "Installatori di infissi e serramenti",
-      "Mansioni": "FACCHINAGGIO, MONTAGGIO DI INFISSI ",
-      "ComuneSedeLavoro": "Tivoli",
-      "TipoContratto": "APPRENDISTATO PROFESSIONALIZZANTE O CONTRATTO DI MESTIERE",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-20",
-      "DataScadenzaISO": "2026-12-07",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16664"
+      "CPI": "SILD_ROMA",
+      "ID_Richiesta": "P608CSI",
+      "DataInserimento": "23/11/2026",
+      "DataScadenza": "11/12/2026",
+      "Azienda": "INCRESO SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Specialisti della gestione e del controllo nelle imprese private",
+      "Mansioni": "JUNIOR COMPLIANCE SPECIALIST - SUPPORTO OPERATIVO E DATA ENTRY NELLA RACCOLTA DOCUMENTALE FINALIZZATA ALLE CERTIFICAZIONI AZIENDALI E MONITORAGGIO DEI PROCESSI INTERNI, SOTTO LA DIRETTA GUIDA E SUPERVISIONEDEI RESPONSABILI.",
+      "ComuneSedeLavoro": "Roma",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
+      "DataInserimentoISO": "2026-11-23",
+      "DataScadenzaISO": "2026-12-11",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16435"
     },
     {
       "CPI": "CPI VITERBO",
@@ -823,6 +823,22 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16666"
     },
     {
+      "CPI": "CPI TIVOLI",
+      "ID_Richiesta": "P229C13",
+      "DataInserimento": "20/11/2026",
+      "DataScadenza": "07/12/2026",
+      "Azienda": "MG MONTAGGI",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "Installatori di infissi e serramenti",
+      "Mansioni": "FACCHINAGGIO, MONTAGGIO DI INFISSI ",
+      "ComuneSedeLavoro": "Tivoli",
+      "TipoContratto": "APPRENDISTATO PROFESSIONALIZZANTE O CONTRATTO DI MESTIERE",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-20",
+      "DataScadenzaISO": "2026-12-07",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16664"
+    },
+    {
       "CPI": "CPI ROMA TESTACCIO",
       "ID_Richiesta": "P860C09",
       "DataInserimento": "20/11/2026",
@@ -839,22 +855,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/15980"
     },
     {
-      "CPI": "CPI FONDI",
-      "ID_Richiesta": "P884S06",
-      "DataInserimento": "20/11/2026",
-      "DataScadenza": "15/12/2026",
-      "Azienda": "MORO SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "cuoco di ristorante",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Sperlonga",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-20",
-      "DataScadenzaISO": "2026-12-15",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16663"
-    },
-    {
       "CPI": "SILD_VITERBO",
       "ID_Richiesta": "P104NSV",
       "DataInserimento": "20/11/2026",
@@ -869,6 +869,22 @@
       "DataInserimentoISO": "2026-11-20",
       "DataScadenzaISO": "2026-12-09",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16665"
+    },
+    {
+      "CPI": "CPI FONDI",
+      "ID_Richiesta": "P884S06",
+      "DataInserimento": "20/11/2026",
+      "DataScadenza": "15/12/2026",
+      "Azienda": "MORO SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "cuoco di ristorante",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Sperlonga",
+      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-11-20",
+      "DataScadenzaISO": "2026-12-15",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16663"
     },
     {
       "CPI": "SILD_LATINA",
@@ -949,22 +965,6 @@
       "DataInserimentoISO": "2026-11-19",
       "DataScadenzaISO": "2026-12-15",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16662"
-    },
-    {
-      "CPI": "CPI VITERBO",
-      "ID_Richiesta": "P675N10",
-      "DataInserimento": "19/11/2026",
-      "DataScadenza": "02/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Addetti a funzioni di segreteria",
-      "Mansioni": "Contatti con clienti , emissione fatture elettroniche ecc",
-      "ComuneSedeLavoro": "Viterbo",
-      "TipoContratto": "TIROCINIO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-11-19",
-      "DataScadenzaISO": "2026-12-02",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16371"
     }
   ]
 }
