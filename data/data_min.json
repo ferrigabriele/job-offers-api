@@ -2,7 +2,7 @@
   "meta": {
     "progetto": "SOFIA - Prototipo di assistente virtuale per i Centri per l’Impiego",
     "versione": "clean",
-    "ultimo_aggiornamento": "2026-12-13",
+    "ultimo_aggiornamento": "2026-12-14",
     "avviso": "⚠️ Questo file JSON è generato a scopo di test. I dati non sono ufficiali e possono contenere errori o essere incompleti. Usare solo per prototipazione tecnica interna."
   },
   "offerte": [
@@ -23,6 +23,22 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16027"
     },
     {
+      "CPI": "CPI MONTEROTONDO",
+      "ID_Richiesta": "P597N05",
+      "DataInserimento": "10/12/2026",
+      "DataScadenza": "24/12/2026",
+      "Azienda": "ELETTROSERVICE S.P.A.",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "ausiliario di vendita",
+      "Mansioni": "supporto al cliente nel punto vendita; riordino dei prodotti",
+      "ComuneSedeLavoro": "Monterotondo",
+      "TipoContratto": "TIROCINIO",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-10",
+      "DataScadenzaISO": "2026-12-24",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16843"
+    },
+    {
       "CPI": "CPI COLLEFERRO",
       "ID_Richiesta": "P259S05",
       "DataInserimento": "10/12/2026",
@@ -37,6 +53,22 @@
       "DataInserimentoISO": "2026-12-10",
       "DataScadenzaISO": "2026-12-26",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16836"
+    },
+    {
+      "CPI": "CPI ROMA CINECITTA'",
+      "ID_Richiesta": "P1225C06",
+      "DataInserimento": "10/12/2026",
+      "DataScadenza": "18/12/2026",
+      "Azienda": "FOR SERVICES SRL",
+      "NumeroLavoratoriRichiesti": 15,
+      "Qualifica": "corriere",
+      "Mansioni": null,
+      "ComuneSedeLavoro": "Roma",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-10",
+      "DataScadenzaISO": "2026-12-18",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16844"
     },
     {
       "CPI": "CPI COLLEFERRO",
@@ -69,6 +101,22 @@
       "DataInserimentoISO": "2026-12-10",
       "DataScadenzaISO": "2026-12-24",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16837"
+    },
+    {
+      "CPI": "SILD_FROSINONE",
+      "ID_Richiesta": "P185SSF",
+      "DataInserimento": "09/12/2026",
+      "DataScadenza": "20/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Addetti a funzioni di segreteria",
+      "Mansioni": "ADDETTI SEGRETERIA GENERALE CON UTILIZZO PC E TELEFONO",
+      "ComuneSedeLavoro": "Piedimonte San Germano",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
+      "DataInserimentoISO": "2026-12-09",
+      "DataScadenzaISO": "2026-12-20",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16833"
     },
     {
       "CPI": "CPI FROSINONE",
@@ -119,22 +167,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16831"
     },
     {
-      "CPI": "SILD_FROSINONE",
-      "ID_Richiesta": "P185SSF",
-      "DataInserimento": "09/12/2026",
-      "DataScadenza": "20/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Addetti a funzioni di segreteria",
-      "Mansioni": "ADDETTI SEGRETERIA GENERALE CON UTILIZZO PC E TELEFONO",
-      "ComuneSedeLavoro": "Piedimonte San Germano",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": "Disabili art 1 Legge 68/99",
-      "DataInserimentoISO": "2026-12-09",
-      "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16833"
-    },
-    {
       "CPI": "CPI ANZIO",
       "ID_Richiesta": "P539S02",
       "DataInserimento": "07/12/2026",
@@ -167,22 +199,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16820"
     },
     {
-      "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P401S12",
-      "DataInserimento": "04/12/2026",
-      "DataScadenza": "21/12/2026",
-      "Azienda": "OC SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Disegnatori tecnici - DISEGNATORE JUNIOR DI IMPIANTI E STRUTTURE CLEANROOM ",
-      "Mansioni": "Disegno esecutivo di pareti modulari, soffitti, serramenti e componenti per camere pulite; Coordinamento del layout edile/architettonico con le reti HVAC, elettriche e di processo farmaceutico; Redazione di elenchi materiali e schemi di montaggio per i team di installazione;Aggiornamento della documentazione tecnica finale per le fasi di qualifica e validazione (GMP).",
-      "ComuneSedeLavoro": "Pontinia",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-04",
-      "DataScadenzaISO": "2026-12-21",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16391"
-    },
-    {
       "CPI": "CPI ROMA OSTIA",
       "ID_Richiesta": "P1453C07",
       "DataInserimento": "04/12/2026",
@@ -197,6 +213,22 @@
       "DataInserimentoISO": "2026-12-04",
       "DataScadenzaISO": "2026-12-18",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16817"
+    },
+    {
+      "CPI": "CPI SEZZE SCALO",
+      "ID_Richiesta": "P400S12",
+      "DataInserimento": "04/12/2026",
+      "DataScadenza": "21/12/2026",
+      "Azienda": "OC SRL",
+      "NumeroLavoratoriRichiesti": 2,
+      "Qualifica": "Installatori e montatori di apparecchi e impianti termoidraulici industriali - OPERAIO MONTATORE IMPIANTI HVAC INDUSTRIALI ",
+      "Mansioni": "Installazione di Unità Trattamento Aria (UTA), condotte, centrali termiche/frigorifere e relative tubazioni; Posa e montaggio di filtri ad alta efficienza (HEPA/ULPA) per camere pulite e ambienti sterilizzati; Esecuzione di prove di tenuta (idraulica e aeraulica) e supporto al bilanciamento dei flussi d'aria e alla messa in servizio dell'impianto.",
+      "ComuneSedeLavoro": "Pontinia",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-04",
+      "DataScadenzaISO": "2026-12-21",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16390"
     },
     {
       "CPI": "CPI ALBANO",
@@ -216,22 +248,6 @@
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P400S12",
-      "DataInserimento": "04/12/2026",
-      "DataScadenza": "21/12/2026",
-      "Azienda": "OC SRL",
-      "NumeroLavoratoriRichiesti": 2,
-      "Qualifica": "Installatori e montatori di apparecchi e impianti termoidraulici industriali - OPERAIO MONTATORE IMPIANTI HVAC INDUSTRIALI ",
-      "Mansioni": "Installazione di Unità Trattamento Aria (UTA), condotte, centrali termiche/frigorifere e relative tubazioni; Posa e montaggio di filtri ad alta efficienza (HEPA/ULPA) per camere pulite e ambienti sterilizzati; Esecuzione di prove di tenuta (idraulica e aeraulica) e supporto al bilanciamento dei flussi d'aria e alla messa in servizio dell'impianto.",
-      "ComuneSedeLavoro": "Pontinia",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-04",
-      "DataScadenzaISO": "2026-12-21",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16390"
-    },
-    {
-      "CPI": "CPI SEZZE SCALO",
       "ID_Richiesta": "P409S12",
       "DataInserimento": "04/12/2026",
       "DataScadenza": "21/12/2026",
@@ -245,6 +261,22 @@
       "DataInserimentoISO": "2026-12-04",
       "DataScadenzaISO": "2026-12-21",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16816"
+    },
+    {
+      "CPI": "CPI SEZZE SCALO",
+      "ID_Richiesta": "P408S12",
+      "DataInserimento": "04/12/2026",
+      "DataScadenza": "21/12/2026",
+      "Azienda": "DELTA SISTEMI DI SICUREZZA SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Installatori e riparatori di impianti elettrici industriali",
+      "Mansioni": "La risorsa si occupa della preparazione, installazione, controllo e manutenzione degli impianti di sicurezza (sistemi anti intrusione, sistemi di allarme, videosorveglianza, ecc.). Predispone l'impianto di sicurezza e di cablaggio strutturato, effettuando la posa, il cablaggio e la configurazione degli elementi, sulla base delle indicazioni progettuali e nel rispetto della normativa di settore.",
+      "ComuneSedeLavoro": "Sabaudia",
+      "TipoContratto": "NON DEFINITO",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-04",
+      "DataScadenzaISO": "2026-12-21",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16815"
     },
     {
       "CPI": "SILD_VITERBO",
@@ -264,22 +296,6 @@
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P408S12",
-      "DataInserimento": "04/12/2026",
-      "DataScadenza": "21/12/2026",
-      "Azienda": "DELTA SISTEMI DI SICUREZZA SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Installatori e riparatori di impianti elettrici industriali",
-      "Mansioni": "La risorsa si occupa della preparazione, installazione, controllo e manutenzione degli impianti di sicurezza (sistemi anti intrusione, sistemi di allarme, videosorveglianza, ecc.). Predispone l'impianto di sicurezza e di cablaggio strutturato, effettuando la posa, il cablaggio e la configurazione degli elementi, sulla base delle indicazioni progettuali e nel rispetto della normativa di settore.",
-      "ComuneSedeLavoro": "Sabaudia",
-      "TipoContratto": "NON DEFINITO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-04",
-      "DataScadenzaISO": "2026-12-21",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16815"
-    },
-    {
-      "CPI": "CPI SEZZE SCALO",
       "ID_Richiesta": "P402S12",
       "DataInserimento": "04/12/2026",
       "DataScadenza": "21/12/2026",
@@ -293,6 +309,22 @@
       "DataInserimentoISO": "2026-12-04",
       "DataScadenzaISO": "2026-12-21",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16368"
+    },
+    {
+      "CPI": "CPI SEZZE SCALO",
+      "ID_Richiesta": "P401S12",
+      "DataInserimento": "04/12/2026",
+      "DataScadenza": "21/12/2026",
+      "Azienda": "OC SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Disegnatori tecnici - DISEGNATORE JUNIOR DI IMPIANTI E STRUTTURE CLEANROOM ",
+      "Mansioni": "Disegno esecutivo di pareti modulari, soffitti, serramenti e componenti per camere pulite; Coordinamento del layout edile/architettonico con le reti HVAC, elettriche e di processo farmaceutico; Redazione di elenchi materiali e schemi di montaggio per i team di installazione;Aggiornamento della documentazione tecnica finale per le fasi di qualifica e validazione (GMP).",
+      "ComuneSedeLavoro": "Pontinia",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-04",
+      "DataScadenzaISO": "2026-12-21",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16391"
     },
     {
       "CPI": "CPI ALBANO",
@@ -328,22 +360,6 @@
     },
     {
       "CPI": "CPI ALBANO",
-      "ID_Richiesta": "P257C01",
-      "DataInserimento": "04/12/2026",
-      "DataScadenza": "02/02/2027",
-      "Azienda": "INGALLINA SRL",
-      "NumeroLavoratoriRichiesti": 7,
-      "Qualifica": "IDRAULICO INDUSTRIALE - INSTALLAZIONE, RIPARAZIONE E MANUTENZIONE DI IMPIANTI IDRAULICI INDUSTRIALI",
-      "Mansioni": "INSTALLAZIONE, RIPARAZIONE E MANUTENZIONE DI IMPIANTI IDRAULICI INUSTRIALI",
-      "ComuneSedeLavoro": "Albano Laziale",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-04",
-      "DataScadenzaISO": "2027-02-02",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16493"
-    },
-    {
-      "CPI": "CPI ALBANO",
       "ID_Richiesta": "P260C01",
       "DataInserimento": "04/12/2026",
       "DataScadenza": "02/02/2027",
@@ -357,6 +373,22 @@
       "DataInserimentoISO": "2026-12-04",
       "DataScadenzaISO": "2027-02-02",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16502"
+    },
+    {
+      "CPI": "CPI ALBANO",
+      "ID_Richiesta": "P257C01",
+      "DataInserimento": "04/12/2026",
+      "DataScadenza": "02/02/2027",
+      "Azienda": "INGALLINA SRL",
+      "NumeroLavoratoriRichiesti": 7,
+      "Qualifica": "IDRAULICO INDUSTRIALE - INSTALLAZIONE, RIPARAZIONE E MANUTENZIONE DI IMPIANTI IDRAULICI INDUSTRIALI",
+      "Mansioni": "INSTALLAZIONE, RIPARAZIONE E MANUTENZIONE DI IMPIANTI IDRAULICI INUSTRIALI",
+      "ComuneSedeLavoro": "Albano Laziale",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-04",
+      "DataScadenzaISO": "2027-02-02",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16493"
     },
     {
       "CPI": "CPI ALBANO",
@@ -392,19 +424,19 @@
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P397S12",
+      "ID_Richiesta": "P388S12",
       "DataInserimento": "03/12/2026",
       "DataScadenza": "20/12/2026",
-      "Azienda": "F.LLI ROSSETTO S.R.L.",
+      "Azienda": "INST.EL. S.R.L.",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Carpentieri e montatori di carpenteria metallica - Costruzione ed assemblaggio di elementi e giunti metallici di strutture portanti, di tubi e di condotte in campo civile, navale, aeronautico e ferroviario",
-      "Mansioni": "Costruzione ed assemblaggio di elementi e giunti metallici di strutture portanti, di tubi e di condotte in campo civile, navale, aeronautico e ferroviario.\nLavorazioni per taglio e deformazione con macchine tradizionali e macchine utensili a controllo numerico.",
-      "ComuneSedeLavoro": "Pontinia",
+      "Qualifica": "Tecnici della gestione di cantieri edili - CAPOCANTIERE",
+      "Mansioni": "Coordinamento e supervisione delle attività di cantiere; gestione delle squadre operative interne e dei subappaltatori; pianificazione delle attività e monitoraggio dello stato avanzamento lavori; lettura e interpretazione di schemi elettrici e progetti tecnici; supervisione installazione impianti elettrici industriali MT/BT; interfaccia diretta con committenti e Direzione Lavori; controllo qualità e rispetto delle normative di sicurezza; supporto tecnico nella fase di preventivazione e gestione economica della commessa",
+      "ComuneSedeLavoro": "Latina",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-12-03",
       "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14106"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/12652"
     },
     {
       "CPI": "CPI ROMA OSTIA",
@@ -424,35 +456,35 @@
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P398S12",
+      "ID_Richiesta": "P397S12",
       "DataInserimento": "03/12/2026",
       "DataScadenza": "20/12/2026",
       "Azienda": "F.LLI ROSSETTO S.R.L.",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Disegnatori tecnici - Realizza elaborati grafici di natura bidimensionale e tridimensionale attraverso l'uso di tecnologie hardware e software specifiche, sulla base delle richieste del cliente",
-      "Mansioni": "Realizzazione di elaborati grafici di natura bidimensionale e tridimensionale attraverso l'uso di tecnologie hardware e software specifiche, sulla base delle richieste del cliente.\nAnalisi della domanda del cliente, indagine preliminare del sito, studio di fattibilità, elaborazione del progetto preliminare.",
+      "Qualifica": "Carpentieri e montatori di carpenteria metallica - Costruzione ed assemblaggio di elementi e giunti metallici di strutture portanti, di tubi e di condotte in campo civile, navale, aeronautico e ferroviario",
+      "Mansioni": "Costruzione ed assemblaggio di elementi e giunti metallici di strutture portanti, di tubi e di condotte in campo civile, navale, aeronautico e ferroviario.\nLavorazioni per taglio e deformazione con macchine tradizionali e macchine utensili a controllo numerico.",
       "ComuneSedeLavoro": "Pontinia",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-12-03",
       "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14107"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14106"
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P388S12",
+      "ID_Richiesta": "P387S12",
       "DataInserimento": "03/12/2026",
       "DataScadenza": "20/12/2026",
       "Azienda": "INST.EL. S.R.L.",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Tecnici della gestione di cantieri edili - CAPOCANTIERE",
-      "Mansioni": "Coordinamento e supervisione delle attività di cantiere; gestione delle squadre operative interne e dei subappaltatori; pianificazione delle attività e monitoraggio dello stato avanzamento lavori; lettura e interpretazione di schemi elettrici e progetti tecnici; supervisione installazione impianti elettrici industriali MT/BT; interfaccia diretta con committenti e Direzione Lavori; controllo qualità e rispetto delle normative di sicurezza; supporto tecnico nella fase di preventivazione e gestione economica della commessa",
+      "NumeroLavoratoriRichiesti": 3,
+      "Qualifica": "Installatori e riparatori di impianti elettrici industriali - ELETTRICISTA IMPIANTISTA INDUSTRIALE",
+      "Mansioni": "Installazione, cablaggio e manutenzione di impianti elettrici industriali BT/MT; realizzazione e modifica di quadri elettrici, canalizzazioni, passaggio cavi, terminazioni; ricerca guasti, diagnostica e ripristino su linee, motori, sensori e PLC (base); verifiche strumentali e collaudi nel rispetto delle normative CEI e delle procedure di sicurezza; compilazione della documentazione tecnica/rapportini di intervento.",
       "ComuneSedeLavoro": "Latina",
       "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-12-03",
       "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/12652"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/12651"
     },
     {
       "CPI": "CPI SORA",
@@ -472,22 +504,6 @@
     },
     {
       "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P387S12",
-      "DataInserimento": "03/12/2026",
-      "DataScadenza": "20/12/2026",
-      "Azienda": "INST.EL. S.R.L.",
-      "NumeroLavoratoriRichiesti": 3,
-      "Qualifica": "Installatori e riparatori di impianti elettrici industriali - ELETTRICISTA IMPIANTISTA INDUSTRIALE",
-      "Mansioni": "Installazione, cablaggio e manutenzione di impianti elettrici industriali BT/MT; realizzazione e modifica di quadri elettrici, canalizzazioni, passaggio cavi, terminazioni; ricerca guasti, diagnostica e ripristino su linee, motori, sensori e PLC (base); verifiche strumentali e collaudi nel rispetto delle normative CEI e delle procedure di sicurezza; compilazione della documentazione tecnica/rapportini di intervento.",
-      "ComuneSedeLavoro": "Latina",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-03",
-      "DataScadenzaISO": "2026-12-20",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/12651"
-    },
-    {
-      "CPI": "CPI SEZZE SCALO",
       "ID_Richiesta": "P386S12",
       "DataInserimento": "03/12/2026",
       "DataScadenza": "20/12/2026",
@@ -503,20 +519,20 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/12650"
     },
     {
-      "CPI": "CPI ROMA PRIMAVALLE",
-      "ID_Richiesta": "P555C08",
+      "CPI": "CPI SEZZE SCALO",
+      "ID_Richiesta": "P398S12",
       "DataInserimento": "03/12/2026",
-      "DataScadenza": "12/12/2026",
-      "Azienda": "Azienda riservata",
+      "DataScadenza": "20/12/2026",
+      "Azienda": "F.LLI ROSSETTO S.R.L.",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Piastrellisti e rivestimentisti in pietra e materiali assimilati",
-      "Mansioni": "posa pavimenti e piastrelle",
-      "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Qualifica": "Disegnatori tecnici - Realizza elaborati grafici di natura bidimensionale e tridimensionale attraverso l'uso di tecnologie hardware e software specifiche, sulla base delle richieste del cliente",
+      "Mansioni": "Realizzazione di elaborati grafici di natura bidimensionale e tridimensionale attraverso l'uso di tecnologie hardware e software specifiche, sulla base delle richieste del cliente.\nAnalisi della domanda del cliente, indagine preliminare del sito, studio di fattibilità, elaborazione del progetto preliminare.",
+      "ComuneSedeLavoro": "Pontinia",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-12-03",
-      "DataScadenzaISO": "2026-12-12",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16810"
+      "DataScadenzaISO": "2026-12-20",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14107"
     },
     {
       "CPI": "CPI SEZZE SCALO",
@@ -551,22 +567,6 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16782"
     },
     {
-      "CPI": "CPI FROSINONE",
-      "ID_Richiesta": "P973S08",
-      "DataInserimento": "03/12/2026",
-      "DataScadenza": "17/12/2026",
-      "Azienda": "Azienda riservata",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Gommisti",
-      "Mansioni": "Addetto alla manutenzione, riparazione e sostituzione di pneumatici per auto, furgoni, camion e altri veicoli",
-      "ComuneSedeLavoro": "Frosinone",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-03",
-      "DataScadenzaISO": "2026-12-17",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16809"
-    },
-    {
       "CPI": "CPI VELLETRI",
       "ID_Richiesta": "P239C14",
       "DataInserimento": "03/12/2026",
@@ -597,6 +597,22 @@
       "DataInserimentoISO": "2026-12-03",
       "DataScadenzaISO": "2026-12-17",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16422"
+    },
+    {
+      "CPI": "CPI SEZZE SCALO",
+      "ID_Richiesta": "P405S12",
+      "DataInserimento": "03/12/2026",
+      "DataScadenza": "17/12/2026",
+      "Azienda": "Azienda riservata",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Installatori e riparatori di impianti elettrici industriali - MANUTENTORE ELETTRICO",
+      "Mansioni": "Esecuzione di controlli periodici su quadri elettrici, linee di confezionamento, motori, sensori e sistemi di automazione per evitare fermi macchina; Diagnosi di malfunzionamenti tramite la lettura di schemi elettrici per ripristinare il ciclo produttivo; Regolazione, configurazione e calibrazione di strumentazioni, inverter, fotocellule e azionamenti durante i cambi formato.\n",
+      "ComuneSedeLavoro": "Pontinia",
+      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-03",
+      "DataScadenzaISO": "2026-12-17",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16421"
     },
     {
       "CPI": "CPI ROMA TIBURTINO",
@@ -695,36 +711,20 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16638"
     },
     {
-      "CPI": "CPI SEZZE SCALO",
-      "ID_Richiesta": "P405S12",
+      "CPI": "CPI FROSINONE",
+      "ID_Richiesta": "P973S08",
       "DataInserimento": "03/12/2026",
       "DataScadenza": "17/12/2026",
       "Azienda": "Azienda riservata",
       "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Installatori e riparatori di impianti elettrici industriali - MANUTENTORE ELETTRICO",
-      "Mansioni": "Esecuzione di controlli periodici su quadri elettrici, linee di confezionamento, motori, sensori e sistemi di automazione per evitare fermi macchina; Diagnosi di malfunzionamenti tramite la lettura di schemi elettrici per ripristinare il ciclo produttivo; Regolazione, configurazione e calibrazione di strumentazioni, inverter, fotocellule e azionamenti durante i cambi formato.\n",
-      "ComuneSedeLavoro": "Pontinia",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Qualifica": "Gommisti",
+      "Mansioni": "Addetto alla manutenzione, riparazione e sostituzione di pneumatici per auto, furgoni, camion e altri veicoli",
+      "ComuneSedeLavoro": "Frosinone",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
       "Preselezione Riservata": null,
       "DataInserimentoISO": "2026-12-03",
       "DataScadenzaISO": "2026-12-17",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16421"
-    },
-    {
-      "CPI": "CPI POMEZIA",
-      "ID_Richiesta": "P460S11",
-      "DataInserimento": "02/12/2026",
-      "DataScadenza": "01/01/2027",
-      "Azienda": "DELTA SISTEMI DI SICUREZZA SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Elettricisti ed installatori di impianti elettrici nelle costruzioni civili",
-      "Mansioni": "Installazione/manutenzione di impianti speciali per la sicurezza (antintrusione, antincendio, video sorveglianza, controllo accessi) e per il cablaggio strutturato",
-      "ComuneSedeLavoro": "Pomezia",
-      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-02",
-      "DataScadenzaISO": "2027-01-01",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16764"
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16809"
     },
     {
       "CPI": "CPI RIETI",
@@ -741,6 +741,22 @@
       "DataInserimentoISO": "2026-12-02",
       "DataScadenzaISO": "2026-12-16",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16759"
+    },
+    {
+      "CPI": "CPI POMEZIA",
+      "ID_Richiesta": "P460S11",
+      "DataInserimento": "02/12/2026",
+      "DataScadenza": "01/01/2027",
+      "Azienda": "DELTA SISTEMI DI SICUREZZA SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Elettricisti ed installatori di impianti elettrici nelle costruzioni civili",
+      "Mansioni": "Installazione/manutenzione di impianti speciali per la sicurezza (antintrusione, antincendio, video sorveglianza, controllo accessi) e per il cablaggio strutturato",
+      "ComuneSedeLavoro": "Pomezia",
+      "TipoContratto": "LAVORO A TEMPO DETERMINATO                  ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-02",
+      "DataScadenzaISO": "2027-01-01",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16764"
     },
     {
       "CPI": "CPI CASSINO",
@@ -791,6 +807,22 @@
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/15979"
     },
     {
+      "CPI": "CPI VELLETRI",
+      "ID_Richiesta": "P238C14",
+      "DataInserimento": "02/12/2026",
+      "DataScadenza": "17/12/2026",
+      "Azienda": "SIVERTECH SRL",
+      "NumeroLavoratoriRichiesti": 1,
+      "Qualifica": "Fabbri - FABBRO - VERNICIATORE",
+      "Mansioni": "lavorazione di infissi blindati in acciaio e verniciatura a polveri",
+      "ComuneSedeLavoro": "Lariano",
+      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
+      "Preselezione Riservata": null,
+      "DataInserimentoISO": "2026-12-02",
+      "DataScadenzaISO": "2026-12-17",
+      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16777"
+    },
+    {
       "CPI": "CPI LATINA",
       "ID_Richiesta": "P461S09",
       "DataInserimento": "02/12/2026",
@@ -821,22 +853,6 @@
       "DataInserimentoISO": "2026-12-02",
       "DataScadenzaISO": "2026-12-17",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16806"
-    },
-    {
-      "CPI": "CPI VELLETRI",
-      "ID_Richiesta": "P238C14",
-      "DataInserimento": "02/12/2026",
-      "DataScadenza": "17/12/2026",
-      "Azienda": "SIVERTECH SRL",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "Fabbri - FABBRO - VERNICIATORE",
-      "Mansioni": "lavorazione di infissi blindati in acciaio e verniciatura a polveri",
-      "ComuneSedeLavoro": "Lariano",
-      "TipoContratto": "LAVORO A TEMPO INDETERMINATO                ",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-02",
-      "DataScadenzaISO": "2026-12-17",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16777"
     },
     {
       "CPI": "SILD_LATINA",
@@ -949,22 +965,6 @@
       "DataInserimentoISO": "2026-12-01",
       "DataScadenzaISO": "2026-12-14",
       "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/14269"
-    },
-    {
-      "CPI": "CPI ROMA PRIMAVALLE",
-      "ID_Richiesta": "P553C08",
-      "DataInserimento": "01/12/2026",
-      "DataScadenza": "13/12/2026",
-      "Azienda": "Studio Lotesoriere",
-      "NumeroLavoratoriRichiesti": 1,
-      "Qualifica": "ragioniere",
-      "Mansioni": null,
-      "ComuneSedeLavoro": "Roma",
-      "TipoContratto": "TIROCINIO",
-      "Preselezione Riservata": null,
-      "DataInserimentoISO": "2026-12-01",
-      "DataScadenzaISO": "2026-12-13",
-      "LinkPubblicazioneOfferta": "https://www.regione.lazio.it/cittadini/lavoro/offerte-lavoro/16757"
     }
   ]
 }
